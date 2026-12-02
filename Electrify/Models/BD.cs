@@ -7,7 +7,7 @@ namespace Electrify.Models;
 public class BD
 {
 private readonly string _connectionString =
-@"Server=localhost\SQLEXPRESS;
+@"Server=localhost;
   Database=Electrify;
   Integrated Security=True;
   TrustServerCertificate=True;";
