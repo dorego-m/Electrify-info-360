@@ -6,11 +6,11 @@ namespace Electrify.Models;
 
 public class BD
 {
-    private readonly string _connectionString =
-    @"Server=localhost;
-      Database=Electrify;
-      Integrated Security=True;
-      TrustServerCertificate=True;";
+private readonly string _connectionString =
+@"Server=localhost\SQLEXPRESS;
+  Database=Electrify;
+  Integrated Security=True;
+  TrustServerCertificate=True;";
 
     public Usuario? ValidarUsuario(string email, string contraseña)
     {
