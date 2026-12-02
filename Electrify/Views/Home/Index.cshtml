@@ -15,11 +15,18 @@
                     reducir gastos y aprovechar mejor la energía.
                 </p>
 
-                <div class="hero-botones">
-                    <a class="nav-registro" href='@Url.Action("RegistrarEmpresa", "Home")'>Comenzar gratis</a>
-                    <a class="nav-login" href="#como-funciona">Cómo funciona</a>
-                </div>
-            </div>
+               <div class="botones-inicio">
+    <a asp-controller="Empresa"
+       asp-action="RegistrarEmpresa"
+       class="btn-comenzar">
+        Comenzar Gratis
+    </a>
+
+    <a href="#que-es" class="btn-funciona">
+        Como funciona
+    </a>
+</div>
+</div>
 
             <div class="hero-imagen">
                 <img src="/img/dashboard-electrify.png" alt="Panel de Electrify">
